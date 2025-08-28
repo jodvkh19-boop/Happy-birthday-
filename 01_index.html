@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="lo">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HBD ທີ່ຮັກ ❤</title>
+  <style>
+    :root {
+      --bg1: #ffafbd;
+      --bg2: #ffc3a0;
+      --ink: #2b2b2b;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body,
+    html {
+      height: 100%;
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans Lao", sans-serif;
+      color: var(--ink)
+    }
+
+    .hero {
+      min-height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4rem 1.5rem;
+      background: linear-gradient(135deg, var(--bg1), var(--bg2));
+      animation: shift 12s ease-in-out infinite alternate
+    }
+
+    @keyframes shift {
+      to {
+        filter: hue-rotate(25deg)
+      }
+    }
+
+    h1 {
+      font-size: clamp(2rem, 6vw, 4rem);
+      line-height: 1.15;
+      margin: 0 0 1rem
+    }
+
+    p.lead {
+      font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+      opacity: .9;
+      margin: .25rem 0
+    }
+
+    .cta {
+      margin-top: 1.5rem;
+      display: inline-flex;
+      gap: .75rem;
+      flex-wrap: wrap;
+      justify-content: center
+    }
+
+    a.btn {
+      background: var(--white);
+      color: #ff4e6a;
+      text-decoration: none;
+      padding: .9rem 1.2rem;
+      border-radius: 14px;
+      font-weight: 700;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+      transition: .25s
+    }
+
+    a.btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, .22)
+    }
+
+    .nav {
+      position: fixed;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      backdrop-filter: blur(8px);
+      background: rgba(255, 255, 255, .45);
+      border-radius: 999px;
+      padding: .4rem .8rem;
+      display: flex;
+      gap: .4rem
+    }
+
+    .nav a {
+      font-size: .9rem;
+      text-decoration: none;
+      color: #c6285b;
+      padding: .4rem .7rem;
+      border-radius: 999px
+    }
+
+    .nav a:hover {
+      background: rgba(255, 255, 255, .8)
+    }
+
+    .heart {
+      position: absolute;
+      inset: auto 0 12%;
+      margin: auto;
+      font-size: 52px;
+      animation: pulse 1.8s infinite
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        transform: scale(1)
+      }
+
+      50% {
+        transform: scale(1.15)
+      }
+    }
+
+    .credit {
+      position: fixed;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: .8rem;
+      opacity: .75
+    }
+  </style>
+</head>
+
+<body>
+  <div class="nav">
+    <a href="01_index.html">ບ້ານ</a>
+    <a href="02_memories.html">ຄວາມຊົງຈຳ</a>
+    <a href="03_timeline.html">ເວລາຮັກ</a>
+    <a href="04_wishes.html">ຄໍາອວຍພອນ</a>
+    <a href="05_surprise.html">ປະຫວັsນ</a>
+  </div>
+  <main class="hero">
+    <div>
+      <div class="heart">💖</div>
+      <h1>ສຸກສັນວັນເກີດ ໂຕນອ້ຍຂອງອ້າຍ</h1>
+      <p class="lead">ຂໍໃຫ້ວັນນີ້ເຕັມໄປດ້ວຍຮອຍຍີ້ມ, ຄວາມສົດໃສ ແລະ ຄວາມຮັກອຸ່ນໆ.</p>
+      <p class="lead">ອ້າຍຂອບໃຈທີ່ນອ້ງເຂົ້າມາເຕີມເຕັມໂລກນ້ອຍໆຂອງອ້າຍ.</p>
+      <div class="cta">
+        <a class="btn" href="02_memories.html">ກົດປຸ່ມນີ້
+        </a>
+       
+      </div>
+    </div>
+  </main>
+
+</body>
+
+</html>
